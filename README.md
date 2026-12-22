@@ -8,6 +8,8 @@ I took published colorectal cancer data and asked three questions with Python. F
 
 This is my first bioinformatics program, written in Python to analyze and visualize published genetic and epidemiological data on colorectal cancer. As a beginner project, it applies a range of data science techniques to small datasets, to prepare me for working with larger ones, pulling data from APIs, parsing JSON and web scraping where needed.
 
+![Colorectal Cancer Data Analysis Pipeline](data_analysis_pipeline.png)
+
 ## What I created
 
 I took published colorectal cancer data and built new charts and calculations from it in Python. The charts, word cloud and calculated rates below are my own contribution, and I did not find them in this form in the original studies.
