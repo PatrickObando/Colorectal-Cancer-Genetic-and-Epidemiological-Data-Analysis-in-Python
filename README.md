@@ -2,6 +2,8 @@
 
 By Patrick Obando Avila
 
+[LinkedIn post about this project](https://www.linkedin.com/feed/update/urn:li:activity:7541281219112505344/)
+
 I took published colorectal cancer data and asked three questions with Python. For each one, this page shows what the original source gives and what I created from it.
 
 This is my first bioinformatics program, written in Python to analyze and visualize published genetic and epidemiological data on colorectal cancer. As a beginner project, it applies a range of data science techniques to small datasets, to prepare me for working with larger ones, pulling data from APIs, parsing JSON and web scraping where needed.
