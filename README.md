@@ -2,7 +2,11 @@
 
 By Patrick Obando Avila
 
-[LinkedIn post about this project](https://www.linkedin.com/feed/update/urn:li:activity:7541281219112505344/)
+Original code completed December 10, 2025.
+
+[LinkedIn post about this project](https://www.linkedin.com/feed/update/urn:li:activity:7541491988513079296/)
+
+After learning Python to prepare for my master's degree, I took published colorectal cancer data and used Python, pandas, Matplotlib, WordCloud, JSON, APIs, web scraping, requests, BeautifulSoup and regular expressions to answer three genetic and epidemiological questions about colon cancer and its most mentioned risk factors.
 
 I took published colorectal cancer data and asked three questions with Python. For each one, this page shows what the original source gives and what I created from it.
 
